@@ -11,7 +11,7 @@ st.set_page_config(
 if "chats" not in st.session_state:
     st.session_state.chats=[]
     st.session_state.active_chat=None
-API_URL="http://127.0.0.1:8000/ask"
+API_URL="https://videos-jennifer-uri-automated.trycloudflare.com/ask"
 
 if not st.session_state.chats:
     st.session_state.chats.append({
